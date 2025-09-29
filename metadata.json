@@ -1,0 +1,5 @@
+{
+  "name": "Social Poster Generator",
+  "description": "Upload a product image and provide a prompt to generate 12-15 variations of social media posters. Users can change the orientation and download high-resolution results.",
+  "requestFramePermissions": []
+}
